@@ -4,7 +4,7 @@ Okullar için tasarlanmış, yarışma hazırlama ve yönetme platformu.
 
 ## Canlı uygulama
 
-[Uygulamayı açın](https://okul-bilgi-yarismasi.pages.dev/)
+[Uygulamayı açın](https://okulbilgiyarismasi.com/)
 
 ## Neler sunar?
 
